@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaipur</title>
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            font-family: 'Cambria', serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+            
+            background: url("https://plus.unsplash.com/premium_photo-1661901647310-4deafc6f29a5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") 
+                        no-repeat center center/cover;
+            position: relative;
+        }
+
+       
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2; 
+            padding: 20px;
+            max-width: 1000px;
+        }
+
+        h1 {
+            font-style: italic;
+            font-size: 55px;
+           
+        }
+
+        h2 {
+            font-style: italic;
+            font-size: 45px;
+            margin-top: 40px;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        li {
+            font-size: 20px;
+            margin: 10px 0;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+  <section class="container" id="container">
+    <h1>Explore Jaipur</h1>
+    <div class="hello">
+        <p>
+        Jaipur, famously known as the Pink City of India, is a destination that blends royal heritage with vibrant culture. Exploring Jaipur is like walking through history, where every corner tells a story of grandeur and tradition. The city is adorned with magnificent palaces, towering forts, bustling bazaars, and intricate architecture that reflect the glory of the Rajput era.
+        
+        Begin your journey at the Amber Fort, a stunning hilltop fortress offering breathtaking views and a glimpse into royal life. The City Palace showcases a blend of Mughal and Rajput architecture, while the Hawa Mahal, with its iconic honeycomb windows, remains a symbol of Jaipur’s elegance. Don’t miss the Jantar Mantar, a UNESCO World Heritage site that highlights India’s scientific genius.
+       
+        Jaipur is equally famous for its colorful markets. From Johari Bazaar to Bapu Bazaar, visitors can shop for gemstones, textiles, handicrafts, and traditional Rajasthani attire. The city also delights food lovers with its mouthwatering cuisine—try the local dal baati churma, ghewar, and spicy snacks that capture the essence of Rajasthan.
+       
+        Whether you are a history enthusiast, a culture seeker, or an adventurer, Jaipur offers an unforgettable experience, making it an essential stop on your journey with Adhvan Trails.
+        </p>
+    </div>
+    <div>
+        <h2>Things to do in Jaipur</h2>
+        <ol>
+            <li>Visit the majestic Amber Fort and enjoy the hilltop views.</li>
+            <li>Explore the iconic Hawa Mahal, the Palace of Winds.</li>
+            <li>Discover royal heritage at the City Palace.</li>
+            <li>Experience astronomy at Jantar Mantar, a UNESCO site.</li>
+            <li>Shop for jewelry, textiles, and handicrafts in Johari Bazaar.</li>
+            <li>Stroll through the vibrant Bapu Bazaar for souvenirs.</li>
+            <li>Take an evening walk around Jal Mahal (Water Palace).</li>
+            <li>Admire art and culture at Albert Hall Museum.</li>
+        </ol>
+    </div>
+  </section>
+</body>
+</html>

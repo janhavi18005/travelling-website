@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaipur</title>
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            font-family: 'Cambria', serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+            
+            background: url("https://plus.unsplash.com/premium_photo-1661964079694-ccfaf7dc8028?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") 
+                        no-repeat center center/cover;
+            position: relative;
+        }
+
+       
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2; 
+            padding: 20px;
+            max-width: 1000px;
+        }
+
+        h1 {
+            font-style: italic;
+            font-size: 55px;
+           
+        }
+
+        h2 {
+            font-style: italic;
+            font-size: 45px;
+            margin-top: 40px;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        li {
+            font-size: 20px;
+            margin: 10px 0;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+  <section class="container" id="container">
+    <h1>Explore Udaipur</h1>
+    <div class="hello">
+       <p>
+        Udaipur, often called the City of Lakes, is one of India’s most romantic destinations. Surrounded by the Aravalli hills, the city boasts shimmering lakes, palaces, and vibrant bazaars. The crown jewel is Lake Pichola, with the stunning Lake Palace seeming to float on its waters. The City Palace, perched on the banks, showcases a blend of Rajasthani and Mughal architecture, offering breathtaking views of the lake and cityscape. Stroll through the narrow lanes of the old city, where colorful shops sell handicrafts, miniature paintings, and silver jewelry. Jagdish Temple stands as a fine example of intricate stone carving. For a serene experience, visit Saheliyon ki Bari, a lush garden with fountains and marble pavilions. Known for its cultural shows and rich cuisine, Udaipur enchants travelers with its charm, making it a must-visit in Rajasthan.
+       </p>
+        
+    </div>
+    <div>
+        <h2>Things to do in Udaipur</h2>
+        <ol>
+            <li>Boat ride on Lake Pichola</li>
+            <li>Visit the City Palace</li>
+            <li>Explore Jagdish Temple</li>
+            <li>Relax at Saheliyon ki Bari</li>
+            <li>Watch a cultural dance show at Bagore Ki Haveli</li>
+            
+        </ol>
+    </div>
+  </section>
+</body>
+</html>

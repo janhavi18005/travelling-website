@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaipur</title>
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            font-family: 'Cambria', serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+            
+            background: url("https://images.unsplash.com/photo-1598091383021-15ddea10925d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") 
+                        no-repeat center center/cover;
+            position: relative;
+        }
+
+       
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2; 
+            padding: 20px;
+            max-width: 1000px;
+        }
+
+        h1 {
+            font-style: italic;
+            font-size: 55px;
+           
+        }
+
+        h2 {
+            font-style: italic;
+            font-size: 45px;
+            margin-top: 40px;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        li {
+            font-size: 20px;
+            margin: 10px 0;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+  <section class="container" id="container">
+    <h1>Explore Kashmir</h1>
+    <div class="hello">
+       <p>
+        Kashmir, often called “Paradise on Earth”, is renowned for its breathtaking landscapes, snow-capped mountains, and lush valleys. The serene Dal Lake in Srinagar, dotted with colorful houseboats and shikaras, creates an unforgettable experience. The Gulmarg valley transforms into a skier’s haven in winter and a meadow of flowers in summer. Pahalgam is perfect for nature lovers, offering riverside walks and adventure treks. The region’s Mughal gardens, like Shalimar Bagh and Nishat Bagh, reflect elegance and tranquility. Kashmir is also celebrated for its saffron, dry fruits, and exquisite Pashmina shawls. The warm hospitality of locals and the unique flavors of Kashmiri cuisine—like Rogan Josh and Kahwa tea—make every visit special. With its unmatched beauty and cultural richness, Kashmir feels like a dream woven into reality.
+       </p>
+        
+    </div>
+    <div>
+        <h2>Things to do in Kashmir</h2>
+        <ol>
+           <li>Shikara ride on Dal Lake</li>
+           <li>Stay in a houseboat in Srinagar</li>
+           <li>Skiing or cable car ride in Gulmarg</li>
+           <li>Trekking in Pahalgam</li>
+           <li>Visit Mughal Gardens</li>
+            
+        </ol>
+    </div>
+  </section>
+</body>
+</html>
